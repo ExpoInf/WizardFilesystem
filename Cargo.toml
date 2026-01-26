@@ -7,3 +7,4 @@ edition = "2024"
 fuser = "0.16.0"
 vfs = "0.12.2"
 zerocopy = { version ="0.9.0-alpha.0", features = ["derive"] }
+libc = "1.0.0-alpha.2"

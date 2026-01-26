@@ -7,6 +7,7 @@ name = "WizardFS"
 version = "0.1.0"
 dependencies = [
  "fuser",
+ "libc 1.0.0-alpha.2",
  "vfs",
  "zerocopy 0.9.0-alpha.0",
 ]
@@ -36,7 +37,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f98844151eee8917efc50bd9e8318cb963ae8b297431495d3f758616ea5c57db"
 dependencies = [
  "cfg-if",
- "libc",
+ "libc 0.2.180",
  "libredox",
 ]
 
@@ -46,7 +47,7 @@ version = "0.16.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0bb29a3ae32279fe3e79a958fe01899f5fb23eadccee919cf88e145b54ed9367"
 dependencies = [
- "libc",
+ "libc 0.2.180",
  "log",
  "memchr",
  "nix",
@@ -62,13 +63,19 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "bcc35a38544a891a5f7c865aca548a982ccb3b8650a5b06d0fd33a10283c56fc"
 
 [[package]]
+name = "libc"
+version = "1.0.0-alpha.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "85272f924988b0557659867ecbb172a88990b2c5175bebd38c44956e7c74e701"
+
+[[package]]
 name = "libredox"
 version = "0.1.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3d0b95e02c851351f877147b7deea7b1afb1df71b63aa5f8270716e0c5720616"
 dependencies = [
  "bitflags",
- "libc",
+ "libc 0.2.180",
  "redox_syscall",
 ]
 
@@ -93,7 +100,7 @@ dependencies = [
  "bitflags",
  "cfg-if",
  "cfg_aliases",
- "libc",
+ "libc 0.2.180",
 ]
 
 [[package]]
@@ -102,7 +109,7 @@ version = "0.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "30d5b2194ed13191c1999ae0704b7839fb18384fa22e49b57eeaa97d79ce40da"
 dependencies = [
- "libc",
+ "libc 0.2.180",
  "winapi",
 ]
 
